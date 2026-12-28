@@ -1,6 +1,6 @@
 <img src="img/desk.svg" width="100%" alt="Hey there! I'm Yamin. A desk at night with a waveform viewer, an oscilloscope, a breadboard and a small solar car driving across.">
 
-Outside of engineering I mostly lift weights and read books. If you know a good book or want to collaborate on something, tell me!
+Outside of engineering I mostly lift weights and read books. If you know a good book or want to collaborate on something, [email me](mailto:yaminosman880@gmail.com)!
 
 **[My portfolio](https://yamin-osman.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/yamin-osman) · [Email](mailto:yaminosman880@gmail.com)
 
