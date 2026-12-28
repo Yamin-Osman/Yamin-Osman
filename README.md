@@ -1,8 +1,8 @@
 <img src="img/desk.svg" width="100%" alt="Hey there! I'm Yamin. A desk at night with a waveform viewer, an oscilloscope, a breadboard and a small solar car driving across.">
 
-I'm in my first year of engineering at McMaster, and I'm planning to go into electrical or computer engineering. I write firmware for the Solar Car team, and on the side I'm building a CPU in Verilog.
+When I'm not staring at waveforms, I'm probably lifting weights or reading a book. Lifting and debugging feel pretty similar to me: you fail a bunch of times, and then one day it just works.
 
-I'm looking for a Summer 2027 internship in firmware, hardware or validation, so if you have something, I'd love to hear about it.
+This is where I put the stuff I build for fun. If you've got a good book for me, or you just want to talk about chips, send me an email!
 
 **[My portfolio](https://yamin-osman.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/yamin-osman) · [Email](mailto:yaminosman880@gmail.com)
 
