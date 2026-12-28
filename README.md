@@ -1,46 +1,30 @@
-<a href="https://yamin-osman.github.io/Portfolio/"><img src="img/banner.svg" width="100%" alt="Hey, I'm Yamin. I write firmware for a solar car, and I'm building a CPU to figure out how computers work."></a>
+<img src="img/desk.svg" width="100%" alt="Hey there! I'm Yamin. A desk at night with a waveform viewer, an oscilloscope, a breadboard and a small solar car driving across.">
 
-I'm a first-year engineering student at McMaster, and I'm on the firmware team for our solar car. Working on embedded systems is my dream, so most of what's on here is me learning how stuff works by building it.
+I'm in my first year of engineering at McMaster, and I'm planning to go into electrical or computer engineering. I write firmware for the Solar Car team, and on the side I'm building a CPU in Verilog.
 
-**Looking for a Summer 2027 internship (May to August) in firmware, hardware or validation.** If you have something, I'd love to hear about it.
+I'm looking for a Summer 2027 internship in firmware, hardware or validation, so if you have something, I'd love to hear about it.
 
-**[Portfolio](https://yamin-osman.github.io/Portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/yamin-osman)** &nbsp;·&nbsp; **[yaminosman880@gmail.com](mailto:yaminosman880@gmail.com)**
+**[My portfolio](https://yamin-osman.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/yamin-osman) · [Email](mailto:yaminosman880@gmail.com)
 
-## Stuff I've built
+### Right now
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Yamin-Osman/riscv-cpu"><img src="img/riscv.jpg" alt="Diagram of the CPU"></a>
-<h3><a href="https://github.com/Yamin-Osman/riscv-cpu">RISC-V CPU</a></h3>
-A processor from scratch in Verilog. It runs all 40 base instructions, and its first C program sorted a list of numbers and got it right. 115 checks, all in simulation so far.
-</td>
-<td width="50%" valign="top">
-<a href="https://yamin-osman.github.io/Portfolio/#p-dib-port"><img src="img/dib.jpg" alt="Diagram of the driver interface board"></a>
-<h3><a href="https://yamin-osman.github.io/Portfolio/#p-dib-port">Solar car driver interface board</a></h3>
-The board that reads everything the driver touches. I'm moving its firmware from Arduino to ESP-IDF, and it's passing 24 tests before the new boards even show up. The code is the team's, so this goes to my write-up.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Yamin-Osman/Gesture-Glove"><img src="img/glove.jpg" alt="Early prototype of the glove"></a>
-<h3><a href="https://github.com/Yamin-Osman/Gesture-Glove">Gesture glove mouse</a></h3>
-A glove that's also a USB mouse. You tilt your hand to move the cursor, and yes, I've played chess with it. It runs on <a href="https://github.com/Yamin-Osman/BareMetalI2C">an I2C driver I wrote from the datasheet</a>.
-</td>
-<td width="50%" valign="top">
-<a href="https://yamin-osman.github.io/Portfolio/#p-end-effector"><img src="img/gripper.jpg" alt="The 3D-printed gripper"></a>
-<h3><a href="https://yamin-osman.github.io/Portfolio/#p-end-effector">Warehouse robot gripper</a></h3>
-Five of us built one gripper that had to pick up everything from a sponge to a bowl and weigh under 100 g. On demo day it packed all six objects.
-</td>
-</tr>
-</table>
+- **RISC-V CPU:** it runs all 40 base instructions, and it just ran its first C program! Next I'm getting it through the official RISC-V tests.
+- **Solar car:** moving our driver interface board from Arduino to ESP-IDF, so it's ready when the boards get here in January.
+- **Engineers Without Borders:** working on a sensor that turns stuff off in empty rooms, for the Hatch Centre at McMaster.
 
-There's also [a rig that tests ESP32 firmware with nothing plugged in](https://github.com/Yamin-Osman/esp32-qemu-sil), which is what the solar car testing grew out of.
+### Stuff I've built
 
-## Right now
+<p>
+<a href="https://github.com/Yamin-Osman/riscv-cpu"><img src="img/riscv.svg" width="390" alt="RISC-V CPU: a CPU I built in Verilog. It runs all 40 base instructions, and C."></a>
+<a href="https://github.com/Yamin-Osman/Gesture-Glove"><img src="img/glove.svg" width="390" alt="Gesture Glove: a glove that works as a USB mouse. Tilt your hand to move the cursor."></a>
+<a href="https://github.com/Yamin-Osman/BareMetalI2C"><img src="img/i2c.svg" width="390" alt="BareMetalI2C: an I2C driver written straight on the registers, no Wire library."></a>
+<a href="https://github.com/Yamin-Osman/esp32-qemu-sil"><img src="img/esp32.svg" width="390" alt="ESP32 test rig: runs ESP32 firmware in an emulator, so you can test it with nothing plugged in."></a>
+</p>
 
-- Getting my CPU through the official RISC-V tests, because so far it's only passed mine
-- Fixing what came up in my solar car code review, then testing on the real boards in January
-- Building a sensor with Engineers Without Borders that turns things off when a room's empty
+How I made each one, and what went wrong along the way, is on [my portfolio](https://yamin-osman.github.io/Portfolio/#projects).
 
-**What I use:** C, C++, ESP-IDF, FreeRTOS, CAN, SPI, I2C, Verilog, Python, Git
+### What I use
+
+**Code:** C, C++, Python, Verilog, MATLAB<br>
+**Boards and buses:** ESP32, ATmega32U4, FreeRTOS, CAN, I2C, SPI, UART<br>
+**Testing:** Icarus Verilog, QEMU, Unity, pytest, logic analyzer
